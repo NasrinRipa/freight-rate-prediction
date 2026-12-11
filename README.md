@@ -85,8 +85,3 @@ Freight pricing is dynamic and depends on multiple factors including distance, e
 - pip or conda package manager
 - Virtual environment (recommended)
 
-### Step 1: Clone Repository
-
-```bash
-git clone https://github.com/yourusername/load-prediction-assessment.git
-cd load-prediction-assessment
